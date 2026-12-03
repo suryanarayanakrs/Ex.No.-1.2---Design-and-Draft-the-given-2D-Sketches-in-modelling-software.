@@ -70,7 +70,8 @@ ready for submission<img width="1176" height="774"
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
-  alt="Screenshot 2026-11-29 215637" src="https://github.com/user-attachments/assets/f0b77501-7137-4b48-9ec6-728b71421d51" />
+  <img width="1176" height="774" alt="output_image" src="https://github.com/user-attachments/assets/d861fcfb-0396-4ed3-8c82-fcb23c2a9810" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
